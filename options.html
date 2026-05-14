@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Options - CPU Schedule Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+<body data-page="inputs">
+    <div class="process-options">
+        <div class="heading" style="color:#f8f8ffbb">
+            <h1>CPU Schedule Simulator</h1>
+        </div>
+        <div class="picker-card" style="width: 60vw;">
+          <div class="sim-card">
+              <div class="sim-row" id="row-burst">
+                <label class="sim-label"><h1>Burst Time (per Process)</h1></label>
+                <div class="sim-field-group">
+                  <input class="sim-input" type="number" id="burst-input" placeholder="" min="1" style="width: 28.25vw;"/>
+                  <button class="sim-add-btn" id="burst-add">Add →</button>
+                </div>
+              </div>
+              <div class="sim-row" id="row-arrival">
+                <label class="sim-label"><h1>Arrival Time (per Process)</h1></label>
+                <div class="sim-field-group">
+                  <input class="sim-input" type="number" id="arrival-input" placeholder="" disabled min="0" style="width: 27.75vw;"/>
+                  <button class="sim-add-btn" id="arrival-add" disabled>Add →</button>
+                </div>
+              </div>
+              <div class="sim-row" id="row-priority">
+                <label class="sim-label"><h1>Priority Value (per Process)</h1></label>
+                <div class="sim-field-group">
+                  <input class="sim-input" type="number" id="priority-input" placeholder="" disabled style="width: 27vw;"/>
+                  <button class="sim-add-btn" id="priority-add" disabled>Add →</button>
+                </div>
+              </div>
+              <div class="sim-row sim-row-inline">
+                <label class="sim-label"><h1>Process Identifiers</h1></label>
+                <input class="sim-input sim-input-short" type="text" id="procid-input" maxlength="1" placeholder="" disabled style="width: 13.25vw;"/>
+          
+                <label class="sim-label sim-label-gap"><h1>Time Quantum</h1></label>
+                <input class="sim-input sim-input-short" type="number" id="quantum-input" placeholder=" " disabled style="width: 13.25vw;"/>
+              </div>
+          </div>
+        </div>
+        <button class="enter2" id="enter-btn" disabled><h1>ENTER</h1></button>
+    </div>
+</body>
+</html>

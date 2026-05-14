@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results - CPU Schedule Simulator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
+<body data-page="result">
+    <div class="schedule-result" style="gap:60px;">
+        <div class="heading">
+            <h1>CPU Schedule Simulator</h1>
+        </div>
+        <div class="picker-card" style="width: 80vw; height: auto;">
+            <div class="result-wrapper">
+                <div class="result-header">
+                    <h2 class="result-title" id="res-title"></h2>
+                    <p class="result-subtitle" id="res-subtitle"></p>
+                </div>
+                <div class="result-section">
+                    <h3 class="result-section-title">Gantt Chart</h3>
+                    <div class="gantt-scroll-wrapper" id="gantt-scroll-wrapper"></div>
+                </div>
+                <div class="result-section">
+                    <h3 class="result-section-title">Process Metrics</h3>
+                    <div class="table-wrapper">
+                        <table class="metrics-table" id="metrics-table">
+                        <thead>
+                            <tr>
+                            <th>Process</th>
+                            <th>Burst</th>
+                            <th>Arrival</th>
+                            <th>Priority</th>
+                            <th>Completion</th>
+                            <th>WT</th>
+                            <th>TAT</th>
+                            </tr>
+                        </thead>
+                        <tbody id="metrics-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+                <div class="result-footer">
+                    <span id="avg-wt"></span>
+                    <span id="avg-tat"></span>
+                </div>
+            </div>
+        </div>
+        <button class="enter1" id="reset-btn">
+            <h1>RESET</h1>
+        </button>
+    </div>
+</body>
+</html>
